@@ -18,6 +18,12 @@ This operation will create a new MOST Web Framework application. Execute:
     
 to install dependencies.
 
+Serve your app by executing:
+
+    npm run serve
+
+and navigate to http://localhost:3000/
+
 ##### Import data from a JSON file
 
     themost import <data file path> --model <data model name> [--dev]
