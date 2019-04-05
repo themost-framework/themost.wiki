@@ -1,5 +1,10 @@
-### Usage
+#### Installation
 
+Install @themost/cli globally
+
+    npm i @themost/cli -g
+
+#### Usage
 
 ##### Generate a new MOST Web Framework application
 
