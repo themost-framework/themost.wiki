@@ -1,2 +1,2 @@
-[Home](Home)
-[Configuration](web/Configuration)
++ [Home](Home)
++ [Configuration](web/Configuration)
