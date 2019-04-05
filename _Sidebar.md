@@ -1,2 +1,3 @@
 + [Home](Home)
-- [Configuration](Configuration)
++ Get Started
+  - [Configuration](Configuration)
