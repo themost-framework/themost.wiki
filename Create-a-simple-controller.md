@@ -25,7 +25,7 @@ MessageController is a class that extends HttpBaseController:
         @httpGet()
         @httpAction('index')
         getIndex() {
-            return this.view({ message: 'Message World' });
+            return this.view({ message: 'Hello World!' });
         }
         
     }
