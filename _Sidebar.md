@@ -2,4 +2,3 @@
 + [Use command line utility](Use-Command-Line-Utility)
 + Get Started
   - [Create a simple controller](Create-a-simple-controller)
-  - [Configuration](Configuration)
