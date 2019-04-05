@@ -42,7 +42,7 @@ Go to views directory and create a new view:
                 + index.html.ejs
 
 
-server/views/message/index.html
+server/views/message/index.html.ejs
 
     <div>
         <h2><%= model.message %></h2>
