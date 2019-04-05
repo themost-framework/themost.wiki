@@ -1,4 +1,4 @@
 + [Home](Home)
-+ [Use command line utility](Use%20Command%20Line%20Utility)
++ [Use command line utility](Use-Command-Line-Utility)
 + Get Started
   - [Configuration](Configuration)
